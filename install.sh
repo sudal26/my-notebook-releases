@@ -60,11 +60,11 @@ main() {
 		fail "체크섬이 맞지 않아 설치를 중단합니다."
 
 	hdiutil attach -quiet -nobrowse -noautoopen -readonly -mountpoint "$work/mnt" "$work/$dmg"
-	[[ -d "$work/mnt/$app" ]] || fail "DMG에 $app이 없습니다."
+	[[ -d "$work/mnt/$app" ]] || fail "DMG에 ${app}이 없습니다."
 
 	local sudo=""
 	if [[ ! -w "$install_dir" ]]; then
-		echo "$install_dir에 쓸 권한이 없어 sudo로 복사합니다. 관리자 암호를 입력하세요."
+		echo "${install_dir}에 쓸 권한이 없어 sudo로 복사합니다. 관리자 암호를 입력하세요."
 		sudo="sudo"
 	fi
 	$sudo rm -rf "$target"
