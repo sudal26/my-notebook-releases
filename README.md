@@ -1,10 +1,11 @@
 # My Notebook 릴리스
 
-My Notebook macOS 앱의 설치 파일과 자동 업데이트 정보만 보관하는 저장소입니다.
-소스 코드는 이 저장소에 없습니다.
+My Notebook macOS 앱과 Android 오디오북 앱의 설치 파일, 자동 업데이트 정보만 보관하는
+저장소입니다. 소스 코드는 이 저장소에 없습니다.
 
 - 지원 환경: Apple Silicon(M 시리즈) Mac
 - 최신 버전: [Releases](https://github.com/sudal26/my-notebook-releases/releases/latest)
+- Android 폰: [오디오북 앱 설치](android/README.md)
 
 ## 설치
 
