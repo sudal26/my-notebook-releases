@@ -2,7 +2,7 @@
 
 My Notebook 오디오 개요를 폰에서 듣는 앱입니다. Android 10 이상에서 씁니다.
 
-## [오디오북 앱 1.5.0 받기](https://github.com/sudal26/my-notebook-releases/releases/download/android-v1.5.0/audiobook-1.5.0.apk)
+## [오디오북 앱 1.6.0 받기](https://github.com/sudal26/my-notebook-releases/releases/download/android-v1.6.0/audiobook-1.6.0.apk)
 
 1. 폰에서 위 링크를 누르고, 받은 파일을 엽니다.
 2. 처음에는 브라우저가 앱을 설치하도록 허용하라고 묻습니다. **설정**에서 허용하고 돌아옵니다.
@@ -15,6 +15,6 @@ Play 프로텍트가 경고하면 **세부정보**에서 **그래도 설치**를
 
 ## 받은 파일 확인
 
-- 크기: 4,442,908바이트
-- SHA-256: `317fcfe52bb3fbd70a3c7ac44978f5f5439db0fe9f35100bc5187e70765f9d13`
+- 크기: 5,959,743바이트
+- SHA-256: `c3477a209b96c495be86d552bdd3c132d75fdf9350a6dcb623e85c65ac4567ee`
 - 서명 인증서 SHA-256: `d2fa17190d34037369a7b58d2f58d3716aae4413b916dff3f75fe1ff8584ab6b`
